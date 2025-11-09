@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TRANG THÔNG TIN HSE 5S TỔNG KHO</title>
+  <link rel="icon" href="https://drive.google.com/thumbnail?id=1LqeQMQDAU14LYs61X1VLgPdfF-XAa8zQ&sz=w1000">
+
+  <style>
+    :root {
+      --main-red: #c8102e;
+      --main-orange: #ff5733;
+      --bg-light: #f9fafb;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background-color: var(--bg-light);
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      background: linear-gradient(90deg, var(--main-red), var(--main-orange));
+      color: white;
+      padding: 12px 20px;
+      box-shadow: 0 3px 5px rgba(0,0,0,0.2);
+    }
+
+    header img {
+      height: 60px;
+      border-radius: 12px;
+      margin-right: 15px;
+    }
+
+    header h1 {
+      font-size: 1.6em;
+      margin: 0;
+      font-weight: bold;
+      text-transform: uppercase;
+    }
+
+    .banner {
+      width: 100%;
+      overflow: hidden;
+    }
+
+    .banner img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .content {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      padding: 25px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      padding: 20px;
+      transition: transform 0.25s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card h3 {
+      color: var(--main-red);
+      margin-top: 0;
+    }
+
+    .card a {
+      display: inline-block;
+      margin-top: 10px;
+      text-decoration: none;
+      background: var(--main-red);
+      color: white;
+      padding: 8px 15px;
+      border-radius: 8px;
+      transition: background 0.2s;
+    }
+
+    .card a:hover {
+      background: var(--main-orange);
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      color: white;
+      background: var(--main-red);
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="https://drive.google.com/thumbnail?id=1ThElWVMj5Bb5Cvkjkv4td2LEyRjcT9-s&sz=w1000" alt="Logo">
+    <h1>TRANG THÔNG TIN HSE 5S TỔNG KHO</h1>
+  </header>
+
+  <div class="banner">
+    <img src="https://drive.google.com/thumbnail?id=1ThElWVMj5Bb5Cvkjkv4td2LEyRjcT9-s&sz=w1000" alt="Banner">
+  </div>
+
+  <div class="content">
+    <div class="card">
+      <h3>📘 Giới thiệu 5S</h3>
+      <p>5S là phương pháp cải tiến môi trường làm việc: Sàng lọc – Sắp xếp – Sạch sẽ – Săn sóc – Sẵn sàng.</p>
+    </div>
+    <div class="card">
+      <h3>🏭 Thông tin HSE</h3>
+      <p>Quy trình đảm bảo An toàn – Sức khỏe – Môi trường tại Tổng kho.</p>
+      <a href="https://docs.google.com/document/" target="_blank">Xem chi tiết</a>
+    </div>
+    <div class="card">
+      <h3>🧾 Biểu mẫu kiểm tra</h3>
+      <p>Biểu mẫu kiểm tra định kỳ hoạt động 5S.</p>
+      <a href="https://docs.google.com/forms/" target="_blank">Mở biểu mẫu</a>
+    </div>
+    <div class="card">
+      <h3>📊 Báo cáo kết quả</h3>
+      <p>Tổng hợp kết quả đánh giá và báo cáo cải tiến 5S.</p>
+      <a href="https://docs.google.com/spreadsheets/" target="_blank">Xem báo cáo</a>
+    </div>
+  </div>
+
+  <footer>
+    © 2025 HSE 5S | Thiết kế bởi [Tên của bạn]
+  </footer>
+
+</body>
+</html>
